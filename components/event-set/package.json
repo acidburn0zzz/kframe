@@ -33,7 +33,7 @@
     "browserify": "^12.0.1",
     "budo": "^7.1.0",
     "semistandard": "^8.0.0",
-    "shelljs": "^0.6.0",
+    "shelljs": "^0.10.0",
     "snazzy": "^4.0.0",
     "webpack": "^1.12.9"
   },
